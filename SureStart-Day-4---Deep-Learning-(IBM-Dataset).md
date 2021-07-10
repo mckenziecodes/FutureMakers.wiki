@@ -1,0 +1,5 @@
+The issue I wanted to tackle was the fact that facial recognition software has historically underperformed on the faces of Black and Brown people. After doing some research, I discovered that IBM released a data set of over 1 million people to promote fairness and increase accuracy in facial recognition technology. 
+(https://www.ibm.com/blogs/research/2019/01/diversity-in-faces/) 
+(https://www.research.ibm.com/artificial-intelligence/trusted-ai/)
+
+For this dataset, I would likely use a convolutional neural network. This model would work best since it (a) works with images,  (b) isn't prone to overfitting, (c) isn't heavily computational (I do not have an incredibly large amount of memory to work with), and (d) is relatively fast. I could also use a recurrent neural network, but I am not sure how much memory it would need for its operation.
