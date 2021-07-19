@@ -1,5 +1,4 @@
-
-1) In a Fully Connected Neural Network, each neuron from one layer is connected to each neuron in the next layer. CNNs, however, consist of a sequence of unique layers (convolution, pooling, etc.). This difference makes Fully Connected Neural Networks broader and CNNs to be used for more specific applications. Another difference is that CNNs are typically used for image inputs (Fully Connected Neural Networks are more flexible.)
+In a Fully Connected Neural Network, each neuron from one layer is connected to each neuron in the next layer. CNNs, however, consist of a sequence of unique layers (convolution, pooling, etc.). This difference makes Fully Connected Neural Networks broader and CNNs to be used for more specific applications. Another difference is that CNNs are typically used for image inputs (Fully Connected Neural Networks are more flexible.)
 
 There will be an input layer in a Fully Connected Neural network, x amount of hidden layers, and an output layer. Each hidden layer and the output layer will have an activation function assigned to them. The hidden layers take an input, do some calculations, and pass it on to the next layer. The output layer is responsible for feeding an output, and the input layer is responsible for taking something in for the model to process. 
 
