@@ -5,4 +5,7 @@ Today, we learned about the different activation functions used for hidden layer
 - makes the neural network easier to optimize (it's easier when the behaviour is linear)
 - successfully trains deep multi-layer neural networks during backpropagation using a nonlinear activation function.
 
-I can't wait for tomorrow's activities!
+
+A use of the ReLU activation function is for overcoming the vanishing gradient problem. This is wanted, as models will learn faster and have a better performance. 
+
+Source: https://machinelearningmastery.com/rectified-linear-activation-function-for-deep-learning-neural-networks/ 
