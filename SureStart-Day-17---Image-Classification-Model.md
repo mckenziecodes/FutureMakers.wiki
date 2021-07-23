@@ -1,0 +1,1 @@
+Today was a bit disappointing. I severely underestimated the amount of time it took to run the model each time, so I wasn't able to make all the changes that I wished to make. (I was able to change 50 epochs to 30 epochs, but I won't be able to check how it affected the accuracy for over an hour). Tomorrow, I'll be more prepared and start coding earlier in the day. 
