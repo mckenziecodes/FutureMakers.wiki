@@ -1,0 +1,1 @@
+Today's material was a bit harder to wrap my head around and I will definitely need to do some supplementary research on autoencoders. For the building an autoencoder tutorial, I ran into an error that I wasn't able to solve on my own. My plan is to ask about the error in tomorrow's mentor check-in meeting and then finish the rest of the tutorial.
